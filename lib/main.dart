@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
-import 'widgets/custom_image_view.dart';
+//import 'widgets/custom_image_view.dart';
 
 
 import 'core/app_export.dart';
@@ -21,7 +21,7 @@ class MyApp extends StatelessWidget {
         return MaterialApp(
           title: 'brenda_s_application_2',
           debugShowCheckedModeBanner: false,
-          initialRoute: AppRoutes.initialRoute,
+          initialRoute: AppRoutes.loginScreen,
           routes: AppRoutes.routes,
           // 🚨 CRITICAL: NEVER REMOVE OR MODIFY
           builder: (context, child) {
