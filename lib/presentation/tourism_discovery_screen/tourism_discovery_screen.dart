@@ -17,11 +17,26 @@ class TourismDiscoveryScreen extends StatelessWidget {
             child: SingleChildScrollView(
               child: Column(
                 children: [
+                  //titulo
+                  SafeArea(
+                    child: Container(
+                      width: double.infinity,
+                      margin: EdgeInsets.only(left: 10.h),
+                      child: Text(
+                        'Mendoza Explorer',
+                        textAlign: TextAlign.left,
+                        style: TextStyleHelper.instance.headline24SemiBoldPoppins
+                            .copyWith(height: 1.5),
+                      ),
+                    ),
+                  ),
+
+
                   // Main image
                   Container(
                     width: double.infinity,
                     margin: EdgeInsets.only(
-                      top: 94.h,
+                      top: 40.h,
                       left: 28.h,
                       right: 28.h,
                     ),
@@ -33,11 +48,17 @@ class TourismDiscoveryScreen extends StatelessWidget {
                     ),
                   ),
 
+                  Container(
+                    width: double.infinity,
+                    height: 1.h,
+                    margin: EdgeInsets.only(top: 20.h, bottom: 2.h),
+                    color: appTheme.black_900,
+                  ),
                   // Title
                   Container(
                     width: double.infinity,
                     margin: EdgeInsets.only(
-                      top: 52.h,
+                      top: 10.h,
                       left: 10.h,
                     ),
                     child: Text(
@@ -46,6 +67,13 @@ class TourismDiscoveryScreen extends StatelessWidget {
                       style: TextStyleHelper.instance.headline24SemiBoldPoppins
                           .copyWith(height: 1.5),
                     ),
+                  ),
+
+                  Container(
+                    width: double.infinity,
+                    height: 1.h,
+                    margin: EdgeInsets.only(top: 10.h, bottom: 2.h),
+                    color: appTheme.black_900,
                   ),
 
                   // Tab section
@@ -60,10 +88,10 @@ class TourismDiscoveryScreen extends StatelessWidget {
                       mainAxisAlignment: MainAxisAlignment.spaceEvenly,
                       children: [
                         _buildTabItem('Bodega', true),
-                        _buildTabItem('Comidas', false),
-                        _buildTabItem('Actividad', false),
-                        _buildTabItem('Parque', false),
-                        _buildTabItem('Eventos', false),
+                        _buildTabItem('Comidas', true),
+                        _buildTabItem('Actividad', true),
+                        _buildTabItem('Parque', true),
+                        _buildTabItem('Eventos', true),
                       ],
                     ),
                   ),
@@ -103,11 +131,18 @@ class TourismDiscoveryScreen extends StatelessWidget {
                     ),
                   ),
 
+                  // Line separator
+                  Container(
+                    width: double.infinity,
+                    height: 1.h,
+                    margin: EdgeInsets.only(top: 20.h, bottom: 2.h),
+                    color: appTheme.black_900,
+                  ),
                   // Atracciones section
                   Container(
                     width: double.infinity,
                     margin: EdgeInsets.only(
-                      top: 20.h,
+                      top: 10.h,
                       left: 10.h,
                     ),
                     child: Text(
@@ -140,23 +175,23 @@ class TourismDiscoveryScreen extends StatelessWidget {
                 CustomImageView(
                   imagePath: ImageConstant.imgIconIonicons,
                   width: 24.h,
-                  height: 24.h,
+                  height: 60.h,
                   margin: EdgeInsets.only(bottom: 12.h, left: 6.h),
                 ),
                 CustomImageView(
                   imagePath: ImageConstant.imgIconIoniconsGray900,
                   width: 24.h,
-                  height: 24.h,
+                  height: 65.h,
                 ),
                 CustomImageView(
                   imagePath: ImageConstant.imgIconIoniconsGray90024x24,
                   width: 24.h,
-                  height: 24.h,
+                  height: 65.h,
                 ),
                 CustomImageView(
                   imagePath: ImageConstant.imgIconIonicons24x24,
                   width: 24.h,
-                  height: 24.h,
+                  height: 65.h,
                 ),
               ],
             ),

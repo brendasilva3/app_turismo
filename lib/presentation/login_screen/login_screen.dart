@@ -6,7 +6,8 @@ class LoginScreen extends StatelessWidget {
   const LoginScreen({super.key});
   @override
   Widget build(BuildContext context) {
-    return Column(
+    return SingleChildScrollView(
+      child: Column(
       children: [
         Container(
           width: 412,
@@ -181,7 +182,7 @@ class LoginScreen extends StatelessWidget {
                 top: 721,
                 child: GestureDetector(
                   onTap: () {
-                    Navigator.pushNamed(context, AppRoutes.appNavigationScreen);
+                    Navigator.pushNamed(context, AppRoutes.tourismDiscoveryScreen);
                   },
                   child: SizedBox(
                     width: 100.18,
@@ -246,6 +247,7 @@ class LoginScreen extends StatelessWidget {
           ),
         ),
       ],
+      ),
     );
   }
 }
